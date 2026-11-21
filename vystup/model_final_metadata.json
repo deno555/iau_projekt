@@ -1,0 +1,55 @@
+{
+  "model": "LogisticRegression (C=10, class_weight=balanced) s náhodným doplnením a PowerTransformer",
+  "natrenovane": "2026-11-21",
+  "knižnice": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3"
+  },
+  "vstupné atribúty": [
+    "motor_current",
+    "dpFilter",
+    "temperature_oil",
+    "reservoir_pressure",
+    "rms_vibration",
+    "flowmeter",
+    "temp_bearing",
+    "hoursService",
+    "commission_year",
+    "lineCode",
+    "class_duty",
+    "mesiac_sin",
+    "mesiac_cos",
+    "pred_prevadzkou"
+  ],
+  "atribúty modelu": [
+    "dpFilter",
+    "hoursService",
+    "class_duty",
+    "motor_current",
+    "reservoir_pressure",
+    "temp_bearing",
+    "rms_vibration",
+    "flowmeter"
+  ],
+  "trénovacia množina": {
+    "meraní": 11756,
+    "podiel porúch": 0.118
+  },
+  "metriky": {
+    "ROC AUC (CV)": 0.752,
+    "accuracy (test)": 0.691,
+    "precision (test)": 0.23,
+    "recall (test)": 0.685,
+    "F1 (test)": 0.345,
+    "ROC AUC (test)": 0.745,
+    "AP (test)": 0.342
+  },
+  "vlastné triedy potrebné pri načítaní": [
+    "Winsorizer",
+    "MotohodinyImputer",
+    "NahodneDoplnenie",
+    "bez_nan"
+  ],
+  "kroky pred modelom": "vycisti -> do_ml_formatu -> pipeline"
+}
