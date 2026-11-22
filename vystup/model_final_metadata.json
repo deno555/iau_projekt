@@ -20,17 +20,12 @@
     "class_duty",
     "mesiac_sin",
     "mesiac_cos",
-    "pred_prevadzkou",
-    "chyba_motor_current",
-    "chyba_dpFilter",
-    "chyba_temperature_oil",
-    "chyba_rms_vibration",
-    "chyba_hoursService"
+    "pred_prevadzkou"
   ],
   "atribúty modelu": [
     "dpFilter",
-    "class_duty",
     "hoursService",
+    "class_duty",
     "motor_current",
     "reservoir_pressure",
     "temp_bearing",
