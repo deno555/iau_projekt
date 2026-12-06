@@ -1,0 +1,39 @@
+{
+  "model": "HistGradientBoosting (ladený)",
+  "parametre": {
+    "max_depth": 7,
+    "max_iter": 100,
+    "min_samples_leaf": 100
+  },
+  "natrenovane": "2026-12-06",
+  "knižnice": {
+    "scikit-learn": "1.9.1",
+    "pandas": "3.0.6",
+    "numpy": "2.5.3"
+  },
+  "atribúty modelu": [
+    "hour",
+    "dayofweek",
+    "month",
+    "is_weekend",
+    "hour_sin",
+    "hour_cos",
+    "month_sin",
+    "month_cos",
+    "lag_1",
+    "lag_24",
+    "lag_168",
+    "roll_24"
+  ],
+  "trénovacia množina": {
+    "hodín": 26730,
+    "od": "2006-12-23 17:00:00",
+    "do": "2010-01-29 12:00:00"
+  },
+  "metriky": {
+    "MAE (CV)": 0.376,
+    "MAE (test)": 0.333,
+    "RMSE (test)": 0.48,
+    "R2 (test)": 0.594
+  }
+}
